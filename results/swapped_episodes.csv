@@ -1,0 +1,15 @@
+test,repo,folder,task,episode,left_corr_own_camera,left_corr_other_camera,right_corr_own_camera,right_corr_other_camera,gripper_channel_all_zero
+round 1,IPEC-COMMUNITY/FastUMI_100k_lerobot,dual_arm,Arrange_Toothbrush_and_Toothpaste,3505,0.067,0.769,-0.022,0.843,True
+round 1,IPEC-COMMUNITY/FastUMI_100k_lerobot,dual_arm,Arrange_Toothbrush_and_Toothpaste,3549,0.129,0.766,0.114,0.852,True
+round 1,IPEC-COMMUNITY/FastUMI_100k_lerobot,dual_arm,Arrange_Toothbrush_and_Toothpaste,3790,-0.019,0.775,-0.042,0.763,True
+round 1,IPEC-COMMUNITY/FastUMI_100k_lerobot,dual_arm,Fold_the_Jeans,2617,0.252,0.768,0.198,0.783,True
+round 1,IPEC-COMMUNITY/FastUMI_100k_lerobot,dual_arm,Fold_the_Jeans,2643,-0.116,0.512,-0.074,0.517,True
+screen,IPEC-COMMUNITY/FastUMI_100k_lerobot,dual_arm,Arrange_Toothbrush_and_Toothpaste,3702,0.199,0.834,0.195,0.845,True
+screen,IPEC-COMMUNITY/FastUMI_100k_lerobot,dual_arm,Fold_the_Jeans,2509,0.098,0.718,-0.05,0.757,True
+screen,IPEC-COMMUNITY/FastUMI_100k_lerobot,dual_arm,Fold_the_Jeans,2610,0.311,0.737,0.172,0.792,True
+screen,IPEC-COMMUNITY/FastUMI_100k_lerobot,dual_arm,Fold_the_Jeans,2661,0.119,0.829,0.056,0.85,True
+screen,IPEC-COMMUNITY/FastUMI_100k_lerobot,dual_arm,Fold_the_Jeans,2683,0.115,0.593,0.186,0.637,True
+screen,IPEC-COMMUNITY/FastUMI_100k_lerobot,dual_arm,Fold_the_Jeans,2693,-0.221,0.562,-0.316,0.526,True
+screen,IPEC-COMMUNITY/FastUMI_100k_lerobot,dual_arm,Fold_the_Jeans,2736,0.127,0.792,0.028,0.782,True
+screen,IPEC-COMMUNITY/FastUMI_100k_lerobot,dual_arm,Fold_the_Jeans,2784,-0.31,0.271,-0.29,0.391,True
+round 2,IPEC-COMMUNITY/FastUMI_100k_lerobot,dual_arm,Dispose_of_Desktop_Debris,589,-0.226,0.902,-0.15,0.831,True

@@ -1,0 +1,6 @@
+encoder_quantized: true  # joint encoders repeat exactly at rest
+state: observation.state
+fk: {xml: i2rt_yam/yam.xml, body: link_6, site: grasp_site, joints: [joint1, joint2, joint3, joint4, joint5, joint6]}
+arms:
+  arm1: {joints: [0, 1, 2, 3, 4, 5], grip: 6, own: w1, other: w2}
+  arm2: {joints: [7, 8, 9, 10, 11, 12], grip: 13, own: w2, other: w1}

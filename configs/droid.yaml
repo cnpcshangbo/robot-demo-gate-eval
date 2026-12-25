@@ -1,0 +1,6 @@
+grip_idle_value: 0.0          # Franka/Robotiq channel reads 0.0 when fully open and unused
+encoder_quantized: true  # joint encoders repeat exactly at rest
+state: observation.state.cartesian_position
+grip_key: observation.state.gripper_position
+arms:
+  arm1: {pos: [0, 1, 2], euler_xyz: [3, 4, 5], grip: 0, own: w1}

@@ -1,0 +1,4 @@
+state: observation.state
+arms:
+  arm1: {pos: [0, 1, 2], euler_xyz: [3, 4, 5], grip: 6, own: w1, other: w2}
+  arm2: {pos: [7, 8, 9], euler_xyz: [10, 11, 12], grip: 13, own: w2, other: w1}

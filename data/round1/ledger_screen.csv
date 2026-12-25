@@ -1,0 +1,150 @@
+cohort,id,defect,first,last,seconds,note
+A2,droid/droid/45031/arm1,pose jump without return,117,117,0.07,largest step 43 mm = 0.7 m/s
+A1,fastumi_dual/Add_Rice_to_Rice_Cooker/2857/arm2,pose jump without return,504,504,0.05,largest step 196 mm = 3.9 m/s
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/1323/arm1,pose jump without return,310,310,0.05,largest step 50 mm = 1.0 m/s
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/1658/arm1,tracking snap-back,158,159,0.1,excursion 88 mm
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/1658/arm1,pose jump without return,288,288,0.05,largest step 191 mm = 3.8 m/s
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/179/arm2,pose jump without return,232,232,0.05,largest step 96 mm = 1.9 m/s
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/185/arm1,tracking snap-back,81,82,0.1,excursion 111 mm
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/185/arm1,pose jump without return,273,273,0.05,largest step 492 mm = 9.8 m/s
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/1900/arm1,frozen pose while camera moves,299,325,1.35,"wrist flow 1.17 px, rest limit 0.84"
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/1900/arm1,frozen pose while camera moves,327,353,1.35,"wrist flow 3.58 px, rest limit 0.84"
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/1900/arm1,pose jump without return,326,326,0.05,largest step 147 mm = 2.9 m/s
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/1999/arm1,frozen pose while camera moves,293,331,1.95,"wrist flow 1.00 px, rest limit 0.84"
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/1999/arm1,frozen pose while camera moves,333,371,1.95,"wrist flow 2.80 px, rest limit 0.84"
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/1999/arm1,tracking snap-back,91,92,0.1,excursion 107 mm
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/1999/arm1,pose jump without return,332,332,0.05,largest step 173 mm = 3.5 m/s
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/2061/arm1,frozen pose while camera moves,257,272,0.8,"wrist flow 2.13 px, rest limit 0.84"
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/2061/arm1,frozen pose while camera moves,274,289,0.8,"wrist flow 5.26 px, rest limit 0.84"
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/2061/arm1,pose jump without return,273,273,0.05,largest step 168 mm = 3.4 m/s
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/2366/arm1,frozen pose while camera moves,312,335,1.2,"wrist flow 1.22 px, rest limit 0.84"
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/2366/arm1,frozen pose while camera moves,337,359,1.15,"wrist flow 2.62 px, rest limit 0.84"
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/2366/arm1,pose jump without return,336,336,0.05,largest step 118 mm = 2.4 m/s
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/2366/arm1,pose jump without return,394,394,0.05,largest step 273 mm = 5.5 m/s
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/2384/arm1,frozen pose while camera moves,363,391,1.45,"wrist flow 1.74 px, rest limit 0.84"
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/2384/arm1,frozen pose while camera moves,393,421,1.45,"wrist flow 3.60 px, rest limit 0.84"
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/2384/arm1,pose jump without return,392,392,0.05,largest step 225 mm = 4.5 m/s
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/2384/arm1,pose jump without return,423,424,0.1,largest step 78 mm = 1.6 m/s
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/2441/arm1,tracking snap-back,323,324,0.1,excursion 146 mm
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/2441/arm1,pose jump without return,402,402,0.05,largest step 189 mm = 3.8 m/s
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/2448/arm1,frozen pose while camera moves,265,290,1.3,"wrist flow 1.59 px, rest limit 0.84"
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/2448/arm1,frozen pose while camera moves,292,317,1.3,"wrist flow 3.71 px, rest limit 0.84"
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/2448/arm1,pose jump without return,291,291,0.05,largest step 254 mm = 5.1 m/s
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/2448/arm1,pose jump without return,357,357,0.05,largest step 361 mm = 7.2 m/s
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/286/arm1,tracking snap-back,106,107,0.1,excursion 212 mm
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/3702/arm1,swapped L/R cameras,0,301,15.1,own 0.20 other 0.83
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/3702/arm1,gripper channel all zero,0,301,15.1,
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/3702/arm1,tracking snap-back,197,198,0.1,excursion 49 mm
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/3702/arm1,tracking snap-back,198,201,0.2,excursion 79 mm
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/3702/arm2,swapped L/R cameras,0,301,15.1,own 0.19 other 0.85
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/3702/arm2,gripper channel all zero,0,301,15.1,
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/3943/arm1,frozen pose while camera moves,118,129,0.6,"wrist flow 1.28 px, rest limit 0.84"
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/3943/arm1,frozen pose while camera moves,131,142,0.6,"wrist flow 1.86 px, rest limit 0.84"
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/3943/arm1,gripper channel all zero,0,398,19.95,
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/3943/arm1,tracking snap-back,130,143,0.7,excursion 68 mm
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/511/arm2,pose jump without return,131,131,0.05,largest step 36 mm = 0.7 m/s
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/576/arm1,pose jump without return,267,267,0.05,largest step 72 mm = 1.4 m/s
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/591/arm1,pose jump without return,240,240,0.05,largest step 44 mm = 0.9 m/s
+A1,fastumi_dual/Fold_the_Jeans/1144/arm2,pose jump without return,346,346,0.05,largest step 571 mm = 11.4 m/s
+A1,fastumi_dual/Fold_the_Jeans/1348/arm2,pose jump without return,296,296,0.05,largest step 456 mm = 9.1 m/s
+A1,fastumi_dual/Fold_the_Jeans/2191/arm1,pose jump without return,382,382,0.05,largest step 97 mm = 1.9 m/s
+A1,fastumi_dual/Fold_the_Jeans/2191/arm1,pose jump without return,430,430,0.05,largest step 35 mm = 0.7 m/s
+A1,fastumi_dual/Fold_the_Jeans/2509/arm1,swapped L/R cameras,0,259,13,own 0.10 other 0.72
+A1,fastumi_dual/Fold_the_Jeans/2509/arm1,frozen pose while camera moves,1,23,1.15,"wrist flow 2.14 px, rest limit 0.84"
+A1,fastumi_dual/Fold_the_Jeans/2509/arm1,gripper channel all zero,0,259,13,
+A1,fastumi_dual/Fold_the_Jeans/2509/arm2,swapped L/R cameras,0,259,13,own -0.05 other 0.76
+A1,fastumi_dual/Fold_the_Jeans/2509/arm2,frozen pose while camera moves,1,23,1.15,"wrist flow 2.05 px, rest limit 0.84"
+A1,fastumi_dual/Fold_the_Jeans/2509/arm2,gripper channel all zero,0,259,13,
+A1,fastumi_dual/Fold_the_Jeans/2610/arm1,swapped L/R cameras,0,217,10.9,own 0.31 other 0.74
+A1,fastumi_dual/Fold_the_Jeans/2610/arm1,gripper channel all zero,0,217,10.9,
+A1,fastumi_dual/Fold_the_Jeans/2610/arm2,swapped L/R cameras,0,217,10.9,own 0.17 other 0.79
+A1,fastumi_dual/Fold_the_Jeans/2610/arm2,gripper channel all zero,0,217,10.9,
+A1,fastumi_dual/Fold_the_Jeans/2661/arm1,swapped L/R cameras,0,254,12.75,own 0.12 other 0.83
+A1,fastumi_dual/Fold_the_Jeans/2661/arm1,"identical pose readings, camera still",1,8,0.4,"wrist flow 0.74 px, rest limit 0.84"
+A1,fastumi_dual/Fold_the_Jeans/2661/arm1,gripper channel all zero,0,254,12.75,
+A1,fastumi_dual/Fold_the_Jeans/2661/arm2,swapped L/R cameras,0,254,12.75,own 0.06 other 0.85
+A1,fastumi_dual/Fold_the_Jeans/2661/arm2,"identical pose readings, camera still",1,8,0.4,"wrist flow 0.74 px, rest limit 0.84"
+A1,fastumi_dual/Fold_the_Jeans/2661/arm2,gripper channel all zero,0,254,12.75,
+A1,fastumi_dual/Fold_the_Jeans/2683/arm1,swapped L/R cameras,0,286,14.35,own 0.12 other 0.59
+A1,fastumi_dual/Fold_the_Jeans/2683/arm1,frozen pose while camera moves,1,31,1.55,"wrist flow 2.75 px, rest limit 0.84"
+A1,fastumi_dual/Fold_the_Jeans/2683/arm1,gripper channel all zero,0,286,14.35,
+A1,fastumi_dual/Fold_the_Jeans/2683/arm2,swapped L/R cameras,0,286,14.35,own 0.19 other 0.64
+A1,fastumi_dual/Fold_the_Jeans/2683/arm2,frozen pose while camera moves,1,30,1.5,"wrist flow 2.18 px, rest limit 0.84"
+A1,fastumi_dual/Fold_the_Jeans/2683/arm2,gripper channel all zero,0,286,14.35,
+A1,fastumi_dual/Fold_the_Jeans/2693/arm1,swapped L/R cameras,0,254,12.75,own -0.22 other 0.56
+A1,fastumi_dual/Fold_the_Jeans/2693/arm1,frozen pose while camera moves,1,48,2.4,"wrist flow 3.74 px, rest limit 0.84"
+A1,fastumi_dual/Fold_the_Jeans/2693/arm1,gripper channel all zero,0,254,12.75,
+A1,fastumi_dual/Fold_the_Jeans/2693/arm2,swapped L/R cameras,0,254,12.75,own -0.32 other 0.53
+A1,fastumi_dual/Fold_the_Jeans/2693/arm2,frozen pose while camera moves,1,48,2.4,"wrist flow 4.04 px, rest limit 0.84"
+A1,fastumi_dual/Fold_the_Jeans/2693/arm2,gripper channel all zero,0,254,12.75,
+A1,fastumi_dual/Fold_the_Jeans/2736/arm1,swapped L/R cameras,0,309,15.5,own 0.13 other 0.79
+A1,fastumi_dual/Fold_the_Jeans/2736/arm1,gripper channel all zero,0,309,15.5,
+A1,fastumi_dual/Fold_the_Jeans/2736/arm2,swapped L/R cameras,0,309,15.5,own 0.03 other 0.78
+A1,fastumi_dual/Fold_the_Jeans/2736/arm2,gripper channel all zero,0,309,15.5,
+A1,fastumi_dual/Fold_the_Jeans/2736/arm2,pose jump without return,298,298,0.05,largest step 148 mm = 3.0 m/s
+A1,fastumi_dual/Fold_the_Jeans/2784/arm1,swapped L/R cameras,0,268,13.45,own -0.31 other 0.27
+A1,fastumi_dual/Fold_the_Jeans/2784/arm1,frozen pose while camera moves,1,55,2.75,"wrist flow 5.93 px, rest limit 0.84"
+A1,fastumi_dual/Fold_the_Jeans/2784/arm1,gripper channel all zero,0,268,13.45,
+A1,fastumi_dual/Fold_the_Jeans/2784/arm2,swapped L/R cameras,0,268,13.45,own -0.29 other 0.39
+A1,fastumi_dual/Fold_the_Jeans/2784/arm2,frozen pose while camera moves,1,55,2.75,"wrist flow 7.13 px, rest limit 0.84"
+A1,fastumi_dual/Fold_the_Jeans/2784/arm2,gripper channel all zero,0,268,13.45,
+A1,fastumi_dual/Fold_the_Jeans/2830/arm1,pose jump without return,325,325,0.05,largest step 63 mm = 1.3 m/s
+A1,fastumi_dual/Fold_the_Jeans/2901/arm2,pose jump without return,274,274,0.05,largest step 70 mm = 1.4 m/s
+A1,fastumi_dual/Fold_the_Jeans/73/arm2,pose jump without return,296,296,0.05,largest step 354 mm = 7.1 m/s
+A1,fastumi_dual/Fold_the_Jeans/749/arm2,pose jump without return,414,414,0.05,largest step 196 mm = 3.9 m/s
+A1,fastumi_dual/Open_Double_Door_Shoe_Cabinet/1650/arm2,pose jump without return,120,120,0.05,largest step 173 mm = 3.5 m/s
+A1,fastumi_dual/Open_Double_Door_Shoe_Cabinet/414/arm2,tracking snap-back,59,60,0.1,excursion 48 mm
+A1,fastumi_dual/Open_Double_Door_Shoe_Cabinet/833/arm2,pose jump without return,73,73,0.05,largest step 34 mm = 0.7 m/s
+A1,fastumi_dual/Place_Pot_on_Induction_Cooktop/1042/arm1,pose jump without return,354,354,0.05,largest step 105 mm = 2.1 m/s
+A1,fastumi_dual/Place_Pot_on_Induction_Cooktop/1232/arm1,pose jump without return,344,344,0.05,largest step 286 mm = 5.7 m/s
+A1,fastumi_dual/Place_Pot_on_Induction_Cooktop/1583/arm1,pose jump without return,361,361,0.05,largest step 136 mm = 2.7 m/s
+A1,fastumi_dual/Place_Pot_on_Induction_Cooktop/1701/arm1,pose jump without return,328,328,0.05,largest step 75 mm = 1.5 m/s
+A1,fastumi_dual/Place_Pot_on_Induction_Cooktop/1712/arm1,pose jump without return,319,319,0.05,largest step 265 mm = 5.3 m/s
+A1,fastumi_dual/Place_Pot_on_Induction_Cooktop/2960/arm2,tracking snap-back,60,61,0.1,excursion 43 mm
+A1,fastumi_dual/Place_Pot_on_Induction_Cooktop/2960/arm2,tracking snap-back,61,66,0.3,excursion 40 mm
+A1,fastumi_dual/Place_Pot_on_Induction_Cooktop/856/arm1,pose jump without return,265,265,0.05,largest step 80 mm = 1.6 m/s
+A1,fastumi_dual/Place_Pot_on_Induction_Cooktop/856/arm2,pose jump without return,265,265,0.05,largest step 96 mm = 1.9 m/s
+A1,fastumi_dual/Place_Pot_on_Induction_Cooktop/995/arm1,tracking snap-back,158,159,0.1,excursion 22 mm
+A1,fastumi_single/get_plate_and_spoon_from_dish_rack/2484/arm1,pose jump without return,185,185,0.05,largest step 31 mm = 0.6 m/s
+A1,fastumi_single/get_plate_and_spoon_from_dish_rack/2486/arm1,tracking snap-back,198,200,0.15,excursion 39 mm
+A1,fastumi_single/heat_food_in_toaster_oven/1097/arm1,pose jump without return,127,127,0.05,largest step 38 mm = 0.8 m/s
+A1,fastumi_single/heat_food_in_toaster_oven/1172/arm1,pose jump without return,312,312,0.05,largest step 45 mm = 0.9 m/s
+A1,fastumi_single/heat_food_in_toaster_oven/2275/arm1,pose jump without return,314,314,0.05,largest step 60 mm = 1.2 m/s
+A1,fastumi_single/heat_food_in_toaster_oven/2380/arm1,pose jump without return,368,368,0.05,largest step 64 mm = 1.3 m/s
+A1,fastumi_single/heat_food_in_toaster_oven/700/arm1,pose jump without return,348,348,0.05,largest step 72 mm = 1.4 m/s
+A1,fastumi_single/open_toilet_lid/1058/arm1,tracking snap-back,89,90,0.1,excursion 27 mm
+A1,fastumi_single/open_toilet_lid/1064/arm1,tracking snap-back,98,99,0.1,excursion 37 mm
+A1,fastumi_single/open_toilet_lid/110/arm1,pose jump without return,247,247,0.05,largest step 56 mm = 1.1 m/s
+A1,fastumi_single/open_toilet_lid/110/arm1,pose jump without return,271,271,0.05,largest step 46 mm = 0.9 m/s
+A1,fastumi_single/open_toilet_lid/1387/arm1,pose jump without return,93,94,0.1,largest step 45 mm = 0.9 m/s
+A1,fastumi_single/open_toilet_lid/1395/arm1,tracking snap-back,73,74,0.1,excursion 37 mm
+A1,fastumi_single/open_toilet_lid/1486/arm1,pose jump without return,64,64,0.05,largest step 33 mm = 0.7 m/s
+A1,fastumi_single/open_toilet_lid/1504/arm1,pose jump without return,50,50,0.05,largest step 31 mm = 0.6 m/s
+A1,fastumi_single/open_toilet_lid/1510/arm1,pose jump without return,61,61,0.05,largest step 36 mm = 0.7 m/s
+A1,fastumi_single/open_toilet_lid/1560/arm1,tracking snap-back,66,67,0.1,excursion 46 mm
+A1,fastumi_single/open_toilet_lid/1560/arm1,pose jump without return,176,176,0.05,largest step 42 mm = 0.8 m/s
+A1,fastumi_single/open_toilet_lid/218/arm1,tracking snap-back,68,69,0.1,excursion 26 mm
+A1,fastumi_single/open_toilet_lid/413/arm1,tracking snap-back,95,96,0.1,excursion 38 mm
+A1,fastumi_single/open_toilet_lid/421/arm1,tracking snap-back,82,83,0.1,excursion 47 mm
+A2,yam/yam/2/arm1,"identical pose readings, camera still",60,71,0.4,"wrist flow 0.03 px, rest limit 0.99"
+A2,yam/yam/2/arm1,"identical pose readings, camera still",202,222,0.7,"wrist flow 0.02 px, rest limit 0.99"
+A2,yam/yam/2/arm1,"identical pose readings, camera still",292,315,0.8,"wrist flow 0.01 px, rest limit 0.99"
+A2,yam/yam/2/arm1,"identical pose readings, camera still",413,426,0.47,"wrist flow 0.14 px, rest limit 0.99"
+A2,yam/yam/2/arm1,"identical pose readings, camera still",478,512,1.17,"wrist flow 0.12 px, rest limit 0.99"
+A2,yam/yam/2/arm1,"identical pose readings, camera still",523,565,1.43,"wrist flow 0.04 px, rest limit 0.99"
+A2,yam/yam/2/arm1,"identical pose readings, camera still",612,622,0.37,"wrist flow 0.01 px, rest limit 0.99"
+A2,yam/yam/2/arm1,"identical pose readings, camera still",645,685,1.37,"wrist flow 0.03 px, rest limit 0.99"
+A2,yam/yam/2/arm1,"identical pose readings, camera still",698,714,0.57,"wrist flow 0.02 px, rest limit 0.99"
+A2,yam/yam/2/arm1,"identical pose readings, camera still",784,802,0.63,"wrist flow 0.38 px, rest limit 0.99"
+A2,yam/yam/2/arm1,"identical pose readings, camera still",859,880,0.73,"wrist flow 0.02 px, rest limit 0.99"
+A2,yam/yam/2/arm1,"identical pose readings, camera still",892,901,0.33,"wrist flow 0.03 px, rest limit 0.99"
+A2,yam/yam/2/arm1,"identical pose readings, camera still",904,928,0.83,"wrist flow 0.00 px, rest limit 0.99"
+A2,yam/yam/21/arm2,"identical pose readings, camera still",162,173,0.4,"wrist flow 0.04 px, rest limit 0.99"
+A2,yam/yam/21/arm2,"identical pose readings, camera still",359,371,0.43,"wrist flow 0.06 px, rest limit 0.99"
+A2,yam/yam/23/arm2,"identical pose readings, camera still",20,29,0.33,"wrist flow 0.13 px, rest limit 0.99"
+A2,yam/yam/23/arm2,"identical pose readings, camera still",179,190,0.4,"wrist flow 0.20 px, rest limit 0.99"
+A2,yam/yam/23/arm2,"identical pose readings, camera still",222,363,4.73,"wrist flow 0.11 px, rest limit 0.99"
+A2,yam/yam/23/arm2,"identical pose readings, camera still",379,425,1.57,"wrist flow 0.15 px, rest limit 0.99"
+A2,yam/yam/4/arm1,"identical pose readings, camera still",1,43,1.43,"wrist flow 0.01 px, rest limit 0.99"
+A2,yam/yam/4/arm1,"identical pose readings, camera still",46,133,2.93,"wrist flow 0.01 px, rest limit 0.99"
+A2,yam/yam/4/arm1,"identical pose readings, camera still",136,159,0.8,"wrist flow 0.01 px, rest limit 0.99"

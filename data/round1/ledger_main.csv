@@ -1,0 +1,173 @@
+cohort,id,defect,first,last,seconds,note
+A2,aloha/aloha_battery/26/arm2,camera-pose lag,0,599,12,"96 ms from rig reference, agreed 80 ms"
+A2,aloha/aloha_battery/27/arm1,camera-pose clock rate difference,0,599,12,median agreed skew 3.0%
+A2,droid/droid/51214/arm1,gripper channel all zero,0,182,12.2,
+A2,droid/droid/77194/arm1,gripper channel all zero,0,200,13.4,
+A2,droid/droid/83185/arm1,gripper channel all zero,0,179,12,
+A1,fastumi_dual/Add_Rice_to_Rice_Cooker/2386/arm2,pose jump without return,300,300,0.05,largest step 93 mm = 1.9 m/s
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/1317/arm1,pose jump without return,249,249,0.05,largest step 47 mm = 0.9 m/s
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/2070/arm1,frozen pose while camera moves,193,204,0.6,"wrist flow 6.38 px, rest limit 0.84"
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/2070/arm1,frozen pose while camera moves,206,217,0.6,"wrist flow 5.97 px, rest limit 0.84"
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/2070/arm1,tracking snap-back,253,259,0.35,excursion 29 mm
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/2070/arm1,pose jump without return,192,192,0.05,largest step 37 mm = 0.7 m/s
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/2070/arm1,pose jump without return,205,205,0.05,largest step 140 mm = 2.8 m/s
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/2070/arm1,pose jump without return,235,235,0.05,largest step 335 mm = 6.7 m/s
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/2412/arm1,frozen pose while camera moves,239,268,1.5,"wrist flow 1.65 px, rest limit 0.84"
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/2412/arm1,frozen pose while camera moves,270,300,1.55,"wrist flow 3.29 px, rest limit 0.84"
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/2412/arm1,pose jump without return,269,269,0.05,largest step 181 mm = 3.6 m/s
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/2412/arm1,pose jump without return,335,335,0.05,largest step 287 mm = 5.7 m/s
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/2426/arm1,frozen pose while camera moves,308,328,1.05,"wrist flow 1.72 px, rest limit 0.84"
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/2426/arm1,frozen pose while camera moves,330,350,1.05,"wrist flow 3.13 px, rest limit 0.84"
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/2426/arm1,pose jump without return,329,329,0.05,largest step 124 mm = 2.5 m/s
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/3505/arm1,swapped L/R cameras,0,342,17.15,own 0.07 other 0.77
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/3505/arm1,gripper channel all zero,0,342,17.15,
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/3505/arm1,pose jump without return,160,160,0.05,largest step 41 mm = 0.8 m/s
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/3505/arm2,swapped L/R cameras,0,342,17.15,own -0.02 other 0.84
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/3505/arm2,gripper channel all zero,0,342,17.15,
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/3549/arm1,swapped L/R cameras,0,309,15.5,own 0.13 other 0.77
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/3549/arm1,gripper channel all zero,0,309,15.5,
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/3549/arm2,swapped L/R cameras,0,309,15.5,own 0.11 other 0.85
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/3549/arm2,pose jump without return,286,286,0.05,largest step 238 mm = 4.8 m/s
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/3790/arm1,swapped L/R cameras,0,272,13.65,own -0.02 other 0.78
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/3790/arm2,swapped L/R cameras,0,272,13.65,own -0.04 other 0.76
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/3790/arm2,gripper channel all zero,0,272,13.65,
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/3926/arm1,frozen pose while camera moves,110,134,1.25,"wrist flow 1.44 px, rest limit 0.84"
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/3926/arm1,"identical pose readings, camera still",136,159,1.2,"wrist flow 0.76 px, rest limit 0.84"
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/3926/arm1,gripper channel all zero,0,363,18.2,
+A1,fastumi_dual/Arrange_Toothbrush_and_Toothpaste/3926/arm1,pose jump without return,135,135,0.05,largest step 61 mm = 1.2 m/s
+A1,fastumi_dual/Fold_the_Jeans/2158/arm1,tracking snap-back,82,83,0.1,excursion 24 mm
+A1,fastumi_dual/Fold_the_Jeans/2617/arm1,swapped L/R cameras,0,242,12.15,own 0.25 other 0.77
+A1,fastumi_dual/Fold_the_Jeans/2617/arm1,gripper channel all zero,0,242,12.15,
+A1,fastumi_dual/Fold_the_Jeans/2617/arm2,swapped L/R cameras,0,242,12.15,own 0.20 other 0.78
+A1,fastumi_dual/Fold_the_Jeans/2617/arm2,gripper channel all zero,0,242,12.15,
+A1,fastumi_dual/Fold_the_Jeans/2617/arm2,pose jump without return,230,230,0.05,largest step 296 mm = 5.9 m/s
+A1,fastumi_dual/Fold_the_Jeans/2643/arm1,swapped L/R cameras,0,295,14.8,own -0.12 other 0.51
+A1,fastumi_dual/Fold_the_Jeans/2643/arm1,frozen pose while camera moves,1,50,2.5,"wrist flow 4.46 px, rest limit 0.84"
+A1,fastumi_dual/Fold_the_Jeans/2643/arm1,gripper channel all zero,0,295,14.8,
+A1,fastumi_dual/Fold_the_Jeans/2643/arm2,swapped L/R cameras,0,295,14.8,own -0.07 other 0.52
+A1,fastumi_dual/Fold_the_Jeans/2643/arm2,frozen pose while camera moves,1,50,2.5,"wrist flow 4.24 px, rest limit 0.84"
+A1,fastumi_dual/Fold_the_Jeans/2643/arm2,gripper channel all zero,0,295,14.8,
+A1,fastumi_dual/Fold_the_Jeans/930/arm2,pose jump without return,344,344,0.05,largest step 55 mm = 1.1 m/s
+A1,fastumi_dual/Open_Double_Door_Shoe_Cabinet/1027/arm1,camera-pose lag,0,265,13.3,"162 ms from rig reference, agreed 162 ms"
+A1,fastumi_single/iron_clothes/1315/arm1,pose jump without return,319,319,0.05,largest step 58 mm = 1.2 m/s
+A1,fastumi_single/open_toilet_lid/1501/arm1,tracking snap-back,80,81,0.1,excursion 36 mm
+A1,fastumi_single/open_toilet_lid/1630/arm1,pose jump without return,48,49,0.1,largest step 31 mm = 0.6 m/s
+A1,fastumi_single/open_toilet_lid/589/arm1,tracking snap-back,111,112,0.1,excursion 31 mm
+A2,sailor/sailor/90/arm1,camera-pose clock rate difference,0,2377,118.9,median agreed skew 5.5%
+A2,yam/yam/32/arm1,"identical pose readings, camera still",10,30,0.7,"wrist flow 0.04 px, rest limit 0.99"
+A2,yam/yam/32/arm1,"identical pose readings, camera still",36,46,0.37,"wrist flow 0.00 px, rest limit 0.99"
+A2,yam/yam/32/arm1,"identical pose readings, camera still",48,60,0.43,"wrist flow 0.02 px, rest limit 0.99"
+A2,yam/yam/32/arm1,"identical pose readings, camera still",146,158,0.43,"wrist flow 0.17 px, rest limit 0.99"
+A2,yam/yam/32/arm1,"identical pose readings, camera still",238,248,0.37,"wrist flow 0.03 px, rest limit 0.99"
+A2,yam/yam/32/arm1,"identical pose readings, camera still",347,361,0.5,"wrist flow 0.02 px, rest limit 0.99"
+A2,yam/yam/32/arm1,"identical pose readings, camera still",371,383,0.43,"wrist flow 0.01 px, rest limit 0.99"
+A2,yam/yam/32/arm1,"identical pose readings, camera still",385,400,0.53,"wrist flow 0.03 px, rest limit 0.99"
+A2,yam/yam/34/arm1,"identical pose readings, camera still",862,873,0.4,"wrist flow 0.03 px, rest limit 0.99"
+A2,yam/yam/34/arm2,"identical pose readings, camera still",427,438,0.4,"wrist flow 0.22 px, rest limit 0.99"
+A2,yam/yam/34/arm2,"identical pose readings, camera still",481,502,0.73,"wrist flow 0.00 px, rest limit 0.99"
+A2,yam/yam/34/arm2,"identical pose readings, camera still",519,554,1.2,"wrist flow 0.01 px, rest limit 0.99"
+A2,yam/yam/34/arm2,"identical pose readings, camera still",557,574,0.6,"wrist flow 0.01 px, rest limit 0.99"
+A2,yam/yam/34/arm2,"identical pose readings, camera still",577,588,0.4,"wrist flow 0.00 px, rest limit 0.99"
+A2,yam/yam/34/arm2,"identical pose readings, camera still",605,620,0.53,"wrist flow 0.01 px, rest limit 0.99"
+A2,yam/yam/34/arm2,"identical pose readings, camera still",625,638,0.47,"wrist flow 0.02 px, rest limit 0.99"
+A2,yam/yam/34/arm2,"identical pose readings, camera still",675,709,1.17,"wrist flow 0.04 px, rest limit 0.99"
+A2,yam/yam/34/arm2,"identical pose readings, camera still",739,759,0.7,"wrist flow 0.08 px, rest limit 0.99"
+A2,yam/yam/38/arm1,"identical pose readings, camera still",67,77,0.37,"wrist flow 0.00 px, rest limit 0.99"
+A2,yam/yam/38/arm2,"identical pose readings, camera still",218,237,0.67,"wrist flow 0.06 px, rest limit 0.99"
+A2,yam/yam/38/arm2,"identical pose readings, camera still",455,483,0.97,"wrist flow 0.19 px, rest limit 0.99"
+A2,yam/yam/40/arm1,"identical pose readings, camera still",6,18,0.43,"wrist flow 0.04 px, rest limit 0.99"
+A2,yam/yam/40/arm1,"identical pose readings, camera still",79,89,0.37,"wrist flow 0.01 px, rest limit 0.99"
+A2,yam/yam/42/arm1,"identical pose readings, camera still",33,48,0.53,"wrist flow 0.01 px, rest limit 0.99"
+A2,yam/yam/42/arm1,"identical pose readings, camera still",55,65,0.37,"wrist flow 0.02 px, rest limit 0.99"
+A2,yam/yam/42/arm1,"identical pose readings, camera still",77,111,1.17,"wrist flow 0.01 px, rest limit 0.99"
+A2,yam/yam/42/arm2,"identical pose readings, camera still",464,473,0.33,"wrist flow 0.11 px, rest limit 0.99"
+A2,yam/yam/42/arm2,"identical pose readings, camera still",476,497,0.73,"wrist flow 0.11 px, rest limit 0.99"
+A2,yam/yam/44/arm1,"identical pose readings, camera still",19,55,1.23,"wrist flow 0.03 px, rest limit 0.99"
+A2,yam/yam/44/arm1,"identical pose readings, camera still",83,96,0.47,"wrist flow 0.02 px, rest limit 0.99"
+A2,yam/yam/44/arm1,"identical pose readings, camera still",795,811,0.57,"wrist flow 0.04 px, rest limit 0.99"
+A2,yam/yam/44/arm1,"identical pose readings, camera still",845,858,0.47,"wrist flow 0.03 px, rest limit 0.99"
+A2,yam/yam/45/arm1,"identical pose readings, camera still",395,405,0.37,"wrist flow 0.04 px, rest limit 0.99"
+A2,yam/yam/45/arm1,"identical pose readings, camera still",424,433,0.33,"wrist flow 0.01 px, rest limit 0.99"
+A2,yam/yam/45/arm1,"identical pose readings, camera still",444,453,0.33,"wrist flow 0.11 px, rest limit 0.99"
+A2,yam/yam/45/arm2,"identical pose readings, camera still",687,697,0.37,"wrist flow 0.04 px, rest limit 0.99"
+A2,yam/yam/45/arm2,"identical pose readings, camera still",747,759,0.43,"wrist flow 0.07 px, rest limit 0.99"
+A2,yam/yam/45/arm2,"identical pose readings, camera still",991,1001,0.37,"wrist flow 0.01 px, rest limit 0.99"
+A2,yam/yam/50/arm1,"identical pose readings, camera still",149,179,1.03,"wrist flow 0.03 px, rest limit 0.99"
+A2,yam/yam/50/arm1,"identical pose readings, camera still",192,205,0.47,"wrist flow 0.01 px, rest limit 0.99"
+A2,yam/yam/50/arm1,"identical pose readings, camera still",625,636,0.4,"wrist flow 0.03 px, rest limit 0.99"
+A2,yam/yam/52/arm1,"identical pose readings, camera still",907,916,0.33,"wrist flow 0.01 px, rest limit 0.99"
+A2,yam/yam/52/arm2,"identical pose readings, camera still",871,893,0.77,"wrist flow 0.06 px, rest limit 0.99"
+A2,yam/yam/53/arm2,"identical pose readings, camera still",5,23,0.63,"wrist flow 0.04 px, rest limit 0.99"
+A2,yam/yam/53/arm2,"identical pose readings, camera still",34,43,0.33,"wrist flow 0.00 px, rest limit 0.99"
+A2,yam/yam/59/arm1,"identical pose readings, camera still",45,54,0.33,"wrist flow 0.02 px, rest limit 0.99"
+A2,yam/yam/59/arm1,"identical pose readings, camera still",522,546,0.83,"wrist flow 0.13 px, rest limit 0.99"
+A2,yam/yam/59/arm2,"identical pose readings, camera still",525,544,0.67,"wrist flow 0.05 px, rest limit 0.99"
+A2,yam/yam/61/arm1,"identical pose readings, camera still",5,54,1.67,"wrist flow 0.01 px, rest limit 0.99"
+A2,yam/yam/61/arm1,"identical pose readings, camera still",155,164,0.33,"wrist flow 0.01 px, rest limit 0.99"
+A2,yam/yam/61/arm1,"identical pose readings, camera still",189,208,0.67,"wrist flow 0.03 px, rest limit 0.99"
+A2,yam/yam/61/arm1,"identical pose readings, camera still",211,223,0.43,"wrist flow 0.01 px, rest limit 0.99"
+A2,yam/yam/61/arm2,"identical pose readings, camera still",783,807,0.83,"wrist flow 0.03 px, rest limit 0.99"
+A2,yam/yam/61/arm2,"identical pose readings, camera still",852,865,0.47,"wrist flow 0.03 px, rest limit 0.99"
+A2,yam/yam/61/arm2,"identical pose readings, camera still",964,974,0.37,"wrist flow 0.04 px, rest limit 0.99"
+A2,yam/yam/61/arm2,"identical pose readings, camera still",998,1011,0.47,"wrist flow 0.04 px, rest limit 0.99"
+A2,yam/yam/61/arm2,"identical pose readings, camera still",1023,1033,0.37,"wrist flow 0.08 px, rest limit 0.99"
+A2,yam/yam/62/arm1,"identical pose readings, camera still",40,69,1,"wrist flow 0.02 px, rest limit 0.99"
+A2,yam/yam/62/arm1,"identical pose readings, camera still",98,112,0.5,"wrist flow 0.01 px, rest limit 0.99"
+A2,yam/yam/62/arm1,"identical pose readings, camera still",686,695,0.33,"wrist flow 0.03 px, rest limit 0.99"
+A2,yam/yam/62/arm1,"identical pose readings, camera still",1384,1405,0.73,"wrist flow 0.00 px, rest limit 0.99"
+A2,yam/yam/62/arm2,"identical pose readings, camera still",1317,1326,0.33,"wrist flow 0.15 px, rest limit 0.99"
+A2,yam/yam/62/arm2,"identical pose readings, camera still",1361,1377,0.57,"wrist flow 0.04 px, rest limit 0.99"
+A2,yam/yam/63/arm1,"identical pose readings, camera still",50,109,2,"wrist flow 0.03 px, rest limit 0.99"
+A2,yam/yam/63/arm1,"identical pose readings, camera still",112,125,0.47,"wrist flow 0.04 px, rest limit 0.99"
+A2,yam/yam/63/arm1,"identical pose readings, camera still",135,164,1,"wrist flow 0.04 px, rest limit 0.99"
+A2,yam/yam/63/arm1,"identical pose readings, camera still",209,218,0.33,"wrist flow 0.05 px, rest limit 0.99"
+A2,yam/yam/63/arm1,"identical pose readings, camera still",233,273,1.37,"wrist flow 0.03 px, rest limit 0.99"
+A2,yam/yam/63/arm1,"identical pose readings, camera still",290,299,0.33,"wrist flow 0.03 px, rest limit 0.99"
+A2,yam/yam/63/arm1,"identical pose readings, camera still",965,994,1,"wrist flow 0.01 px, rest limit 0.99"
+A2,yam/yam/63/arm2,"identical pose readings, camera still",569,579,0.37,"wrist flow 0.08 px, rest limit 0.99"
+A2,yam/yam/63/arm2,"identical pose readings, camera still",671,711,1.37,"wrist flow 0.05 px, rest limit 0.99"
+A2,yam/yam/63/arm2,"identical pose readings, camera still",788,800,0.43,"wrist flow 0.14 px, rest limit 0.99"
+A2,yam/yam/63/arm2,"identical pose readings, camera still",803,813,0.37,"wrist flow 0.13 px, rest limit 0.99"
+A2,yam/yam/63/arm2,"identical pose readings, camera still",816,832,0.57,"wrist flow 0.06 px, rest limit 0.99"
+A2,yam/yam/63/arm2,"identical pose readings, camera still",864,882,0.63,"wrist flow 0.06 px, rest limit 0.99"
+A2,yam/yam/63/arm2,"identical pose readings, camera still",885,916,1.07,"wrist flow 0.08 px, rest limit 0.99"
+A2,yam/yam/63/arm2,"identical pose readings, camera still",930,974,1.5,"wrist flow 0.12 px, rest limit 0.99"
+A2,yam/yam/63/arm2,"identical pose readings, camera still",977,994,0.6,"wrist flow 0.03 px, rest limit 0.99"
+A2,yam/yam/70/arm1,"identical pose readings, camera still",1096,1105,0.33,"wrist flow 0.12 px, rest limit 0.99"
+A2,yam/yam/70/arm2,"identical pose readings, camera still",765,792,0.93,"wrist flow 0.07 px, rest limit 0.99"
+A2,yam/yam/70/arm2,"identical pose readings, camera still",795,824,1,"wrist flow 0.05 px, rest limit 0.99"
+A2,yam/yam/70/arm2,"identical pose readings, camera still",950,972,0.77,"wrist flow 0.11 px, rest limit 0.99"
+A2,yam/yam/74/arm1,"identical pose readings, camera still",548,558,0.37,"wrist flow 0.02 px, rest limit 0.99"
+A2,yam/yam/74/arm1,"identical pose readings, camera still",582,598,0.57,"wrist flow 0.01 px, rest limit 0.99"
+A2,yam/yam/74/arm1,"identical pose readings, camera still",621,635,0.5,"wrist flow 0.04 px, rest limit 0.99"
+A2,yam/yam/74/arm1,"identical pose readings, camera still",731,746,0.53,"wrist flow 0.00 px, rest limit 0.99"
+A2,yam/yam/74/arm1,"identical pose readings, camera still",771,782,0.4,"wrist flow 0.02 px, rest limit 0.99"
+A2,yam/yam/74/arm1,"identical pose readings, camera still",785,803,0.63,"wrist flow 0.01 px, rest limit 0.99"
+A2,yam/yam/74/arm1,"identical pose readings, camera still",906,922,0.57,"wrist flow 0.05 px, rest limit 0.99"
+A2,yam/yam/74/arm1,"identical pose readings, camera still",927,939,0.43,"wrist flow 0.03 px, rest limit 0.99"
+A2,yam/yam/74/arm2,"identical pose readings, camera still",103,113,0.37,"wrist flow 0.22 px, rest limit 0.99"
+A2,yam/yam/74/arm2,"identical pose readings, camera still",160,169,0.33,"wrist flow 0.16 px, rest limit 0.99"
+A2,yam/yam/75/arm1,"identical pose readings, camera still",672,706,1.17,"wrist flow 0.02 px, rest limit 0.99"
+A2,yam/yam/75/arm1,"identical pose readings, camera still",1016,1025,0.33,"wrist flow 0.03 px, rest limit 0.99"
+A2,yam/yam/75/arm2,"identical pose readings, camera still",300,311,0.4,"wrist flow 0.08 px, rest limit 0.99"
+A2,yam/yam/75/arm2,"identical pose readings, camera still",314,329,0.53,"wrist flow 0.02 px, rest limit 0.99"
+A2,yam/yam/75/arm2,"identical pose readings, camera still",402,411,0.33,"wrist flow 0.07 px, rest limit 0.99"
+A2,yam/yam/75/arm2,"identical pose readings, camera still",511,524,0.47,"wrist flow 0.09 px, rest limit 0.99"
+A2,yam/yam/76/arm1,"identical pose readings, camera still",568,580,0.43,"wrist flow 0.02 px, rest limit 0.99"
+A2,yam/yam/78/arm1,"identical pose readings, camera still",793,821,0.97,"wrist flow 0.02 px, rest limit 0.99"
+A2,yam/yam/78/arm1,"identical pose readings, camera still",824,837,0.47,"wrist flow 0.00 px, rest limit 0.99"
+A2,yam/yam/78/arm1,"identical pose readings, camera still",840,861,0.73,"wrist flow 0.02 px, rest limit 0.99"
+A2,yam/yam/78/arm1,"identical pose readings, camera still",864,904,1.37,"wrist flow 0.12 px, rest limit 0.99"
+A2,yam/yam/78/arm1,"identical pose readings, camera still",1048,1058,0.37,"wrist flow 0.06 px, rest limit 0.99"
+A2,yam/yam/78/arm1,"identical pose readings, camera still",1067,1080,0.47,"wrist flow 0.04 px, rest limit 0.99"
+A2,yam/yam/78/arm1,"identical pose readings, camera still",1083,1104,0.73,"wrist flow 0.01 px, rest limit 0.99"
+A2,yam/yam/78/arm1,"identical pose readings, camera still",1222,1231,0.33,"wrist flow 0.03 px, rest limit 0.99"
+A2,yam/yam/78/arm1,"identical pose readings, camera still",1234,1243,0.33,"wrist flow 0.03 px, rest limit 0.99"
+A2,yam/yam/78/arm1,"identical pose readings, camera still",1250,1264,0.5,"wrist flow 0.03 px, rest limit 0.99"
+A2,yam/yam/78/arm1,"identical pose readings, camera still",1301,1343,1.43,"wrist flow 0.06 px, rest limit 0.99"
+A2,yam/yam/78/arm1,"identical pose readings, camera still",1346,1357,0.4,"wrist flow 0.09 px, rest limit 0.99"
+A2,yam/yam/78/arm1,"identical pose readings, camera still",1444,1480,1.23,"wrist flow 0.01 px, rest limit 0.99"
+A2,yam/yam/78/arm2,"identical pose readings, camera still",320,330,0.37,"wrist flow 0.21 px, rest limit 0.99"
+A2,yam/yam/78/arm2,"identical pose readings, camera still",460,469,0.33,"wrist flow 0.03 px, rest limit 0.99"
+A2,yam/yam/78/arm2,"identical pose readings, camera still",476,497,0.73,"wrist flow 0.06 px, rest limit 0.99"
+A2,yam/yam/78/arm2,"identical pose readings, camera still",577,587,0.37,"wrist flow 0.31 px, rest limit 0.99"

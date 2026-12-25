@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "robot-demo-gate-eval: held-out transfer test and closed-loop benchmark of quality gates for robot demonstrations"
+type: software
+authors:
+  - family-names: Shang
+    given-names: Bo
+    email: bshang@umd.edu
+version: 1.0.0
+date-released: 2026-12-25
+license: MIT
+repository-code: "https://github.com/cnpcshangbo/robot-demo-gate-eval"

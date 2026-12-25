@@ -1,0 +1,1868 @@
+{
+ "all": {
+  "episodes": 120,
+  "arm_episodes": 190,
+  "clean_segments": 184,
+  "minutes": 63.0552778,
+  "original": {
+   "windows_kept": [
+    0.95933388,
+    0.941427816,
+    0.975676301,
+    121609,
+    126764
+   ],
+   "clean_segments_with_alarm": [
+    0.152173913,
+    0.0994757166,
+    0.20855615,
+    28,
+    184
+   ],
+   "clean_segments_with_abort": [
+    0.0923913043,
+    0.0526315789,
+    0.135869565,
+    17,
+    184
+   ],
+   "onsets": 79,
+   "seconds_per_alarm": 47.8900844,
+   "causes": {
+    "HOLD": 17,
+    "LIN": 7,
+    "LIN+HOLD": 2,
+    "DIVF": 1,
+    "HOLD+DIVF": 1
+   },
+   "verdict": {
+    "PASS": 84,
+    "MASKED_PASS": 25,
+    "REVIEW_QUEUE": 9,
+    "REJECT_RETRY": 2
+   },
+   "hold_found_pose_error_at_least_5mm_or_2deg": {
+    "0.3": [
+     0.837712519,
+     0.803053435,
+     0.871125612,
+     542,
+     647
+    ],
+    "1": [
+     1.0,
+     1.0,
+     1.0,
+     702,
+     702
+    ],
+    "3": [
+     1.0,
+     1.0,
+     1.0,
+     722,
+     722
+    ]
+   },
+   "burst_found": {
+    "25": [
+     0.961956522,
+     0.931428571,
+     0.988888889,
+     177,
+     184
+    ],
+    "50": [
+     0.994565217,
+     0.983143687,
+     1.0,
+     183,
+     184
+    ],
+    "100": [
+     0.994565217,
+     0.983240223,
+     1.0,
+     183,
+     184
+    ]
+   },
+   "speed_flags": {
+    "flagged": 67,
+    "episodes": 15,
+    "low_motion": [
+     0.179104478,
+     0.0963855422,
+     0.323529412,
+     12,
+     67
+    ],
+    "genuine_fast_steps": 94,
+    "genuine_fast_flagged": [
+     0.0319148936,
+     0.0,
+     0.0888888889,
+     3,
+     94
+    ]
+   },
+   "spikes_masked": [
+    63,
+    72
+   ],
+   "gripper_dead": [
+    "fastumi_dual/Dispose_of_Desktop_Debris/589/arm1",
+    "fastumi_dual/Dispose_of_Desktop_Debris/589/arm2"
+   ]
+  },
+  "revised": {
+   "windows_kept": [
+    0.993113187,
+    0.989357916,
+    0.996404925,
+    125891,
+    126764
+   ],
+   "clean_segments_with_alarm": [
+    0.0815217391,
+    0.0386687208,
+    0.130434783,
+    15,
+    184
+   ],
+   "clean_segments_with_abort": [
+    0.0108695652,
+    0.0,
+    0.0279329609,
+    2,
+    184
+   ],
+   "onsets": 30,
+   "seconds_per_alarm": 126.110556,
+   "causes": {
+    "LIN": 9,
+    "HOLD": 4,
+    "DIVF": 1,
+    "HOLD+DIVF": 1
+   },
+   "verdict": {
+    "PASS": 94,
+    "MASKED_PASS": 22,
+    "REVIEW_QUEUE": 3,
+    "REJECT_RETRY": 1
+   },
+   "hold_found_pose_error_at_least_5mm_or_2deg": {
+    "0.3": [
+     0.797527048,
+     0.758011063,
+     0.835681307,
+     516,
+     647
+    ],
+    "1": [
+     0.977207977,
+     0.960982117,
+     0.990304709,
+     686,
+     702
+    ],
+    "3": [
+     0.994459834,
+     0.986975398,
+     1.0,
+     718,
+     722
+    ]
+   },
+   "burst_found": {
+    "25": [
+     0.956521739,
+     0.924324324,
+     0.983957219,
+     176,
+     184
+    ],
+    "50": [
+     0.989130435,
+     0.972067039,
+     1.0,
+     182,
+     184
+    ],
+    "100": [
+     1.0,
+     1.0,
+     1.0,
+     184,
+     184
+    ]
+   },
+   "speed_flags": {
+    "flagged": 49,
+    "episodes": 14,
+    "low_motion": [
+     0.244897959,
+     0.142857143,
+     0.423076923,
+     12,
+     49
+    ],
+    "genuine_fast_steps": 94,
+    "genuine_fast_flagged": [
+     0.0106382979,
+     0.0,
+     0.0394736842,
+     1,
+     94
+    ]
+   },
+   "spikes_masked": [
+    47,
+    72
+   ],
+   "gripper_dead": [
+    "fastumi_dual/Dispose_of_Desktop_Debris/589/arm1",
+    "fastumi_dual/Dispose_of_Desktop_Debris/589/arm2"
+   ]
+  },
+  "swap": {
+   "natural": [
+    "fastumi_dual/Dispose_of_Desktop_Debris/589"
+   ],
+   "injected_found_all": [
+    0.614285714,
+    0.5,
+    0.728571429,
+    43,
+    70
+   ],
+   "injected_found_without_natural": [
+    0.623188406,
+    0.507246377,
+    0.739130435,
+    43,
+    69
+   ]
+  }
+ },
+ "A1": {
+  "episodes": 60,
+  "arm_episodes": 90,
+  "clean_segments": 89,
+  "minutes": 26.2975,
+  "original": {
+   "windows_kept": [
+    0.997364203,
+    0.992000568,
+    1.0,
+    28001,
+    28075
+   ],
+   "clean_segments_with_alarm": [
+    0.0112359551,
+    0.0,
+    0.0352941176,
+    1,
+    89
+   ],
+   "clean_segments_with_abort": [
+    0.0112359551,
+    0.0,
+    0.0352941176,
+    1,
+    89
+   ],
+   "onsets": 1,
+   "seconds_per_alarm": 1577.85,
+   "causes": {
+    "HOLD+DIVF": 1
+   },
+   "verdict": {
+    "PASS": 55,
+    "MASKED_PASS": 3,
+    "REVIEW_QUEUE": 1,
+    "REJECT_RETRY": 1
+   },
+   "hold_found_pose_error_at_least_5mm_or_2deg": {
+    "0.3": [
+     0.88372093,
+     0.847593583,
+     0.917460317,
+     304,
+     344
+    ],
+    "1": [
+     1.0,
+     1.0,
+     1.0,
+     356,
+     356
+    ],
+    "3": [
+     1.0,
+     1.0,
+     1.0,
+     356,
+     356
+    ]
+   },
+   "burst_found": {
+    "25": [
+     1.0,
+     1.0,
+     1.0,
+     89,
+     89
+    ],
+    "50": [
+     1.0,
+     1.0,
+     1.0,
+     89,
+     89
+    ],
+    "100": [
+     1.0,
+     1.0,
+     1.0,
+     89,
+     89
+    ]
+   },
+   "speed_flags": {
+    "flagged": 7,
+    "episodes": 4,
+    "low_motion": [
+     0.428571429,
+     0.0769230769,
+     1.0,
+     3,
+     7
+    ],
+    "genuine_fast_steps": 26,
+    "genuine_fast_flagged": [
+     0.0384615385,
+     0.0,
+     0.0714285714,
+     1,
+     26
+    ]
+   },
+   "spikes_masked": [
+    5,
+    12
+   ],
+   "gripper_dead": [
+    "fastumi_dual/Dispose_of_Desktop_Debris/589/arm1",
+    "fastumi_dual/Dispose_of_Desktop_Debris/589/arm2"
+   ]
+  },
+  "revised": {
+   "windows_kept": [
+    0.997435441,
+    0.992107918,
+    1.0,
+    28003,
+    28075
+   ],
+   "clean_segments_with_alarm": [
+    0.0112359551,
+    0.0,
+    0.0352941176,
+    1,
+    89
+   ],
+   "clean_segments_with_abort": [
+    0.0112359551,
+    0.0,
+    0.0352941176,
+    1,
+    89
+   ],
+   "onsets": 1,
+   "seconds_per_alarm": 1577.85,
+   "causes": {
+    "HOLD+DIVF": 1
+   },
+   "verdict": {
+    "PASS": 55,
+    "MASKED_PASS": 3,
+    "REVIEW_QUEUE": 1,
+    "REJECT_RETRY": 1
+   },
+   "hold_found_pose_error_at_least_5mm_or_2deg": {
+    "0.3": [
+     0.88372093,
+     0.847593583,
+     0.917460317,
+     304,
+     344
+    ],
+    "1": [
+     1.0,
+     1.0,
+     1.0,
+     356,
+     356
+    ],
+    "3": [
+     1.0,
+     1.0,
+     1.0,
+     356,
+     356
+    ]
+   },
+   "burst_found": {
+    "25": [
+     0.97752809,
+     0.941176471,
+     1.0,
+     87,
+     89
+    ],
+    "50": [
+     0.97752809,
+     0.941860465,
+     1.0,
+     87,
+     89
+    ],
+    "100": [
+     1.0,
+     1.0,
+     1.0,
+     89,
+     89
+    ]
+   },
+   "speed_flags": {
+    "flagged": 5,
+    "episodes": 4,
+    "low_motion": [
+     0.6,
+     0.142857143,
+     1.0,
+     3,
+     5
+    ],
+    "genuine_fast_steps": 26,
+    "genuine_fast_flagged": [
+     0.0,
+     0.0,
+     0.0,
+     0,
+     26
+    ]
+   },
+   "spikes_masked": [
+    4,
+    12
+   ],
+   "gripper_dead": [
+    "fastumi_dual/Dispose_of_Desktop_Debris/589/arm1",
+    "fastumi_dual/Dispose_of_Desktop_Debris/589/arm2"
+   ]
+  },
+  "swap": {
+   "natural": [
+    "fastumi_dual/Dispose_of_Desktop_Debris/589"
+   ],
+   "injected_found_all": [
+    0.733333333,
+    0.566666667,
+    0.866666667,
+    22,
+    30
+   ],
+   "injected_found_without_natural": [
+    0.75862069,
+    0.586206897,
+    0.896551724,
+    22,
+    29
+   ]
+  }
+ },
+ "A2": {
+  "episodes": 60,
+  "arm_episodes": 100,
+  "clean_segments": 95,
+  "minutes": 36.7577778,
+  "original": {
+   "windows_kept": [
+    0.948515032,
+    0.926161233,
+    0.96864463,
+    93608,
+    98689
+   ],
+   "clean_segments_with_alarm": [
+    0.284210526,
+    0.197802198,
+    0.373737374,
+    27,
+    95
+   ],
+   "clean_segments_with_abort": [
+    0.168421053,
+    0.097826087,
+    0.242424242,
+    16,
+    95
+   ],
+   "onsets": 78,
+   "seconds_per_alarm": 28.2752137,
+   "causes": {
+    "HOLD": 17,
+    "LIN": 7,
+    "LIN+HOLD": 2,
+    "DIVF": 1
+   },
+   "verdict": {
+    "PASS": 29,
+    "MASKED_PASS": 22,
+    "REVIEW_QUEUE": 8,
+    "REJECT_RETRY": 1
+   },
+   "hold_found_pose_error_at_least_5mm_or_2deg": {
+    "0.3": [
+     0.785478548,
+     0.726639273,
+     0.844069998,
+     238,
+     303
+    ],
+    "1": [
+     1.0,
+     1.0,
+     1.0,
+     346,
+     346
+    ],
+    "3": [
+     1.0,
+     1.0,
+     1.0,
+     366,
+     366
+    ]
+   },
+   "burst_found": {
+    "25": [
+     0.926315789,
+     0.866666667,
+     0.970588235,
+     88,
+     95
+    ],
+    "50": [
+     0.989473684,
+     0.967391304,
+     1.0,
+     94,
+     95
+    ],
+    "100": [
+     0.989473684,
+     0.966666667,
+     1.0,
+     94,
+     95
+    ]
+   },
+   "speed_flags": {
+    "flagged": 60,
+    "episodes": 11,
+    "low_motion": [
+     0.15,
+     0.05,
+     0.266666667,
+     9,
+     60
+    ],
+    "genuine_fast_steps": 68,
+    "genuine_fast_flagged": [
+     0.0294117647,
+     0.0,
+     0.117647059,
+     2,
+     68
+    ]
+   },
+   "spikes_masked": [
+    58,
+    60
+   ],
+   "gripper_dead": []
+  },
+  "revised": {
+   "windows_kept": [
+    0.991883594,
+    0.987152283,
+    0.995970826,
+    97888,
+    98689
+   ],
+   "clean_segments_with_alarm": [
+    0.147368421,
+    0.0714285714,
+    0.234042553,
+    14,
+    95
+   ],
+   "clean_segments_with_abort": [
+    0.0105263158,
+    0.0,
+    0.0337078652,
+    1,
+    95
+   ],
+   "onsets": 29,
+   "seconds_per_alarm": 76.0505747,
+   "causes": {
+    "LIN": 9,
+    "HOLD": 4,
+    "DIVF": 1
+   },
+   "verdict": {
+    "PASS": 39,
+    "MASKED_PASS": 19,
+    "REVIEW_QUEUE": 2
+   },
+   "hold_found_pose_error_at_least_5mm_or_2deg": {
+    "0.3": [
+     0.699669967,
+     0.632861781,
+     0.765105807,
+     212,
+     303
+    ],
+    "1": [
+     0.953757225,
+     0.921450151,
+     0.979710145,
+     330,
+     346
+    ],
+    "3": [
+     0.989071038,
+     0.973614582,
+     1.0,
+     362,
+     366
+    ]
+   },
+   "burst_found": {
+    "25": [
+     0.936842105,
+     0.880434783,
+     0.98,
+     89,
+     95
+    ],
+    "50": [
+     1.0,
+     1.0,
+     1.0,
+     95,
+     95
+    ],
+    "100": [
+     1.0,
+     1.0,
+     1.0,
+     95,
+     95
+    ]
+   },
+   "speed_flags": {
+    "flagged": 44,
+    "episodes": 10,
+    "low_motion": [
+     0.204545455,
+     0.0714285714,
+     0.333333333,
+     9,
+     44
+    ],
+    "genuine_fast_steps": 68,
+    "genuine_fast_flagged": [
+     0.0147058824,
+     0.0,
+     0.0588235294,
+     1,
+     68
+    ]
+   },
+   "spikes_masked": [
+    43,
+    60
+   ],
+   "gripper_dead": []
+  },
+  "swap": {
+   "natural": [],
+   "injected_found_all": [
+    0.525,
+    0.375,
+    0.675,
+    21,
+    40
+   ],
+   "injected_found_without_natural": [
+    0.525,
+    0.375,
+    0.675,
+    21,
+    40
+   ]
+  }
+ },
+ "aloha": {
+  "episodes": 20,
+  "arm_episodes": 40,
+  "clean_segments": 35,
+  "minutes": 11.2366667,
+  "original": {
+   "windows_kept": [
+    0.975200918,
+    0.961814229,
+    0.986845432,
+    33976,
+    34840
+   ],
+   "clean_segments_with_alarm": [
+    0.342857143,
+    0.171428571,
+    0.515151515,
+    12,
+    35
+   ],
+   "clean_segments_with_abort": [
+    0.0285714286,
+    0.0,
+    0.0882352941,
+    1,
+    35
+   ],
+   "onsets": 28,
+   "seconds_per_alarm": 24.0785714,
+   "causes": {
+    "LIN": 7,
+    "HOLD": 4,
+    "LIN+HOLD": 1
+   },
+   "verdict": {
+    "MASKED_PASS": 11,
+    "PASS": 8,
+    "REVIEW_QUEUE": 1
+   },
+   "hold_found_pose_error_at_least_5mm_or_2deg": {
+    "0.3": [
+     0.579545455,
+     0.481927711,
+     0.684782609,
+     51,
+     88
+    ],
+    "1": [
+     1.0,
+     1.0,
+     1.0,
+     120,
+     120
+    ],
+    "3": [
+     1.0,
+     1.0,
+     1.0,
+     139,
+     139
+    ]
+   },
+   "burst_found": {
+    "25": [
+     1.0,
+     1.0,
+     1.0,
+     35,
+     35
+    ],
+    "50": [
+     1.0,
+     1.0,
+     1.0,
+     35,
+     35
+    ],
+    "100": [
+     1.0,
+     1.0,
+     1.0,
+     35,
+     35
+    ]
+   },
+   "speed_flags": {
+    "flagged": 49,
+    "episodes": 3,
+    "low_motion": [
+     0.142857143,
+     0.0666666667,
+     0.222222222,
+     7,
+     49
+    ],
+    "genuine_fast_steps": 49,
+    "genuine_fast_flagged": [
+     0.0,
+     0.0,
+     0.0,
+     0,
+     49
+    ]
+   },
+   "spikes_masked": [
+    49,
+    49
+   ],
+   "gripper_dead": []
+  },
+  "revised": {
+   "windows_kept": [
+    0.980769231,
+    0.971038741,
+    0.989984287,
+    34170,
+    34840
+   ],
+   "clean_segments_with_alarm": [
+    0.342857143,
+    0.171428571,
+    0.515151515,
+    12,
+    35
+   ],
+   "clean_segments_with_abort": [
+    0.0,
+    0.0,
+    0.0,
+    0,
+    35
+   ],
+   "onsets": 27,
+   "seconds_per_alarm": 24.9703704,
+   "causes": {
+    "LIN": 8,
+    "HOLD": 4
+   },
+   "verdict": {
+    "MASKED_PASS": 11,
+    "PASS": 8,
+    "REVIEW_QUEUE": 1
+   },
+   "hold_found_pose_error_at_least_5mm_or_2deg": {
+    "0.3": [
+     0.488636364,
+     0.38372093,
+     0.6,
+     43,
+     88
+    ],
+    "1": [
+     0.966666667,
+     0.937007874,
+     0.991735537,
+     116,
+     120
+    ],
+    "3": [
+     0.992805755,
+     0.977941176,
+     1.0,
+     138,
+     139
+    ]
+   },
+   "burst_found": {
+    "25": [
+     1.0,
+     1.0,
+     1.0,
+     35,
+     35
+    ],
+    "50": [
+     1.0,
+     1.0,
+     1.0,
+     35,
+     35
+    ],
+    "100": [
+     1.0,
+     1.0,
+     1.0,
+     35,
+     35
+    ]
+   },
+   "speed_flags": {
+    "flagged": 36,
+    "episodes": 3,
+    "low_motion": [
+     0.194444444,
+     0.1,
+     0.285714286,
+     7,
+     36
+    ],
+    "genuine_fast_steps": 49,
+    "genuine_fast_flagged": [
+     0.0,
+     0.0,
+     0.0,
+     0,
+     49
+    ]
+   },
+   "spikes_masked": [
+    36,
+    49
+   ],
+   "gripper_dead": []
+  },
+  "swap": {
+   "natural": [],
+   "injected_found_all": [
+    0.05,
+    0.0,
+    0.15,
+    1,
+    20
+   ],
+   "injected_found_without_natural": [
+    0.05,
+    0.0,
+    0.15,
+    1,
+    20
+   ]
+  }
+ },
+ "droid": {
+  "episodes": 20,
+  "arm_episodes": 20,
+  "clean_segments": 20,
+  "minutes": 5.83333333,
+  "original": {
+   "windows_kept": [
+    0.989751998,
+    0.963734555,
+    1.0,
+    4829,
+    4879
+   ],
+   "clean_segments_with_alarm": [
+    0.05,
+    0.0,
+    0.15,
+    1,
+    20
+   ],
+   "clean_segments_with_abort": [
+    0.05,
+    0.0,
+    0.15,
+    1,
+    20
+   ],
+   "onsets": 1,
+   "seconds_per_alarm": 350.0,
+   "causes": {
+    "DIVF": 1
+   },
+   "verdict": {
+    "PASS": 18,
+    "REVIEW_QUEUE": 1,
+    "MASKED_PASS": 1
+   },
+   "hold_found_pose_error_at_least_5mm_or_2deg": {
+    "0.3": [
+     1.0,
+     1.0,
+     1.0,
+     68,
+     68
+    ],
+    "1": [
+     1.0,
+     1.0,
+     1.0,
+     80,
+     80
+    ],
+    "3": [
+     1.0,
+     1.0,
+     1.0,
+     80,
+     80
+    ]
+   },
+   "burst_found": {
+    "25": [
+     0.7,
+     0.5,
+     0.9,
+     14,
+     20
+    ],
+    "50": [
+     1.0,
+     1.0,
+     1.0,
+     20,
+     20
+    ],
+    "100": [
+     1.0,
+     1.0,
+     1.0,
+     20,
+     20
+    ]
+   },
+   "speed_flags": {
+    "flagged": 0,
+    "episodes": 0,
+    "low_motion": null,
+    "genuine_fast_steps": 0,
+    "genuine_fast_flagged": null
+   },
+   "spikes_masked": [
+    0,
+    0
+   ],
+   "gripper_dead": []
+  },
+  "revised": {
+   "windows_kept": [
+    0.989751998,
+    0.963734555,
+    1.0,
+    4829,
+    4879
+   ],
+   "clean_segments_with_alarm": [
+    0.05,
+    0.0,
+    0.15,
+    1,
+    20
+   ],
+   "clean_segments_with_abort": [
+    0.05,
+    0.0,
+    0.15,
+    1,
+    20
+   ],
+   "onsets": 1,
+   "seconds_per_alarm": 350.0,
+   "causes": {
+    "DIVF": 1
+   },
+   "verdict": {
+    "PASS": 18,
+    "REVIEW_QUEUE": 1,
+    "MASKED_PASS": 1
+   },
+   "hold_found_pose_error_at_least_5mm_or_2deg": {
+    "0.3": [
+     0.735294118,
+     0.603174603,
+     0.851351351,
+     50,
+     68
+    ],
+    "1": [
+     0.8625,
+     0.75,
+     0.95,
+     69,
+     80
+    ],
+    "3": [
+     0.9625,
+     0.9,
+     1.0,
+     77,
+     80
+    ]
+   },
+   "burst_found": {
+    "25": [
+     0.7,
+     0.5,
+     0.9,
+     14,
+     20
+    ],
+    "50": [
+     1.0,
+     1.0,
+     1.0,
+     20,
+     20
+    ],
+    "100": [
+     1.0,
+     1.0,
+     1.0,
+     20,
+     20
+    ]
+   },
+   "speed_flags": {
+    "flagged": 0,
+    "episodes": 0,
+    "low_motion": null,
+    "genuine_fast_steps": 0,
+    "genuine_fast_flagged": null
+   },
+   "spikes_masked": [
+    0,
+    0
+   ],
+   "gripper_dead": []
+  }
+ },
+ "fastumi_dual": {
+  "episodes": 30,
+  "arm_episodes": 60,
+  "clean_segments": 60,
+  "minutes": 18.3891667,
+  "original": {
+   "windows_kept": [
+    0.996423759,
+    0.988784014,
+    1.0,
+    19225,
+    19294
+   ],
+   "clean_segments_with_alarm": [
+    0.0166666667,
+    0.0,
+    0.05,
+    1,
+    60
+   ],
+   "clean_segments_with_abort": [
+    0.0166666667,
+    0.0,
+    0.05,
+    1,
+    60
+   ],
+   "onsets": 1,
+   "seconds_per_alarm": 1103.35,
+   "causes": {
+    "HOLD+DIVF": 1
+   },
+   "verdict": {
+    "PASS": 27,
+    "REVIEW_QUEUE": 1,
+    "REJECT_RETRY": 1,
+    "MASKED_PASS": 1
+   },
+   "hold_found_pose_error_at_least_5mm_or_2deg": {
+    "0.3": [
+     0.855895197,
+     0.806866953,
+     0.900862069,
+     196,
+     229
+    ],
+    "1": [
+     1.0,
+     1.0,
+     1.0,
+     240,
+     240
+    ],
+    "3": [
+     1.0,
+     1.0,
+     1.0,
+     240,
+     240
+    ]
+   },
+   "burst_found": {
+    "25": [
+     1.0,
+     1.0,
+     1.0,
+     60,
+     60
+    ],
+    "50": [
+     1.0,
+     1.0,
+     1.0,
+     60,
+     60
+    ],
+    "100": [
+     1.0,
+     1.0,
+     1.0,
+     60,
+     60
+    ]
+   },
+   "speed_flags": {
+    "flagged": 2,
+    "episodes": 2,
+    "low_motion": [
+     1.0,
+     1.0,
+     1.0,
+     2,
+     2
+    ],
+    "genuine_fast_steps": 12,
+    "genuine_fast_flagged": [
+     0.0,
+     0.0,
+     0.0,
+     0,
+     12
+    ]
+   },
+   "spikes_masked": [
+    2,
+    4
+   ],
+   "gripper_dead": [
+    "fastumi_dual/Dispose_of_Desktop_Debris/589/arm1",
+    "fastumi_dual/Dispose_of_Desktop_Debris/589/arm2"
+   ]
+  },
+  "revised": {
+   "windows_kept": [
+    0.996423759,
+    0.988784014,
+    1.0,
+    19225,
+    19294
+   ],
+   "clean_segments_with_alarm": [
+    0.0166666667,
+    0.0,
+    0.05,
+    1,
+    60
+   ],
+   "clean_segments_with_abort": [
+    0.0166666667,
+    0.0,
+    0.05,
+    1,
+    60
+   ],
+   "onsets": 1,
+   "seconds_per_alarm": 1103.35,
+   "causes": {
+    "HOLD+DIVF": 1
+   },
+   "verdict": {
+    "PASS": 27,
+    "REVIEW_QUEUE": 1,
+    "REJECT_RETRY": 1,
+    "MASKED_PASS": 1
+   },
+   "hold_found_pose_error_at_least_5mm_or_2deg": {
+    "0.3": [
+     0.855895197,
+     0.806866953,
+     0.900862069,
+     196,
+     229
+    ],
+    "1": [
+     1.0,
+     1.0,
+     1.0,
+     240,
+     240
+    ],
+    "3": [
+     1.0,
+     1.0,
+     1.0,
+     240,
+     240
+    ]
+   },
+   "burst_found": {
+    "25": [
+     1.0,
+     1.0,
+     1.0,
+     60,
+     60
+    ],
+    "50": [
+     1.0,
+     1.0,
+     1.0,
+     60,
+     60
+    ],
+    "100": [
+     1.0,
+     1.0,
+     1.0,
+     60,
+     60
+    ]
+   },
+   "speed_flags": {
+    "flagged": 2,
+    "episodes": 2,
+    "low_motion": [
+     1.0,
+     1.0,
+     1.0,
+     2,
+     2
+    ],
+    "genuine_fast_steps": 12,
+    "genuine_fast_flagged": [
+     0.0,
+     0.0,
+     0.0,
+     0,
+     12
+    ]
+   },
+   "spikes_masked": [
+    2,
+    4
+   ],
+   "gripper_dead": [
+    "fastumi_dual/Dispose_of_Desktop_Debris/589/arm1",
+    "fastumi_dual/Dispose_of_Desktop_Debris/589/arm2"
+   ]
+  },
+  "swap": {
+   "natural": [
+    "fastumi_dual/Dispose_of_Desktop_Debris/589"
+   ],
+   "injected_found_all": [
+    0.733333333,
+    0.566666667,
+    0.866666667,
+    22,
+    30
+   ],
+   "injected_found_without_natural": [
+    0.75862069,
+    0.586206897,
+    0.896551724,
+    22,
+    29
+   ]
+  }
+ },
+ "fastumi_single": {
+  "episodes": 30,
+  "arm_episodes": 30,
+  "clean_segments": 29,
+  "minutes": 7.90833333,
+  "original": {
+   "windows_kept": [
+    0.999430589,
+    0.998230913,
+    1.0,
+    8776,
+    8781
+   ],
+   "clean_segments_with_alarm": [
+    0.0,
+    0.0,
+    0.0,
+    0,
+    29
+   ],
+   "clean_segments_with_abort": [
+    0.0,
+    0.0,
+    0.0,
+    0,
+    29
+   ],
+   "onsets": 0,
+   "seconds_per_alarm": 474.5,
+   "causes": {},
+   "verdict": {
+    "PASS": 28,
+    "MASKED_PASS": 2
+   },
+   "hold_found_pose_error_at_least_5mm_or_2deg": {
+    "0.3": [
+     0.939130435,
+     0.896551724,
+     0.974137931,
+     108,
+     115
+    ],
+    "1": [
+     1.0,
+     1.0,
+     1.0,
+     116,
+     116
+    ],
+    "3": [
+     1.0,
+     1.0,
+     1.0,
+     116,
+     116
+    ]
+   },
+   "burst_found": {
+    "25": [
+     1.0,
+     1.0,
+     1.0,
+     29,
+     29
+    ],
+    "50": [
+     1.0,
+     1.0,
+     1.0,
+     29,
+     29
+    ],
+    "100": [
+     1.0,
+     1.0,
+     1.0,
+     29,
+     29
+    ]
+   },
+   "speed_flags": {
+    "flagged": 5,
+    "episodes": 2,
+    "low_motion": [
+     0.2,
+     0.0,
+     1.0,
+     1,
+     5
+    ],
+    "genuine_fast_steps": 14,
+    "genuine_fast_flagged": [
+     0.0714285714,
+     0.0,
+     0.0769230769,
+     1,
+     14
+    ]
+   },
+   "spikes_masked": [
+    3,
+    8
+   ],
+   "gripper_dead": []
+  },
+  "revised": {
+   "windows_kept": [
+    0.999658353,
+    0.998938548,
+    1.0,
+    8778,
+    8781
+   ],
+   "clean_segments_with_alarm": [
+    0.0,
+    0.0,
+    0.0,
+    0,
+    29
+   ],
+   "clean_segments_with_abort": [
+    0.0,
+    0.0,
+    0.0,
+    0,
+    29
+   ],
+   "onsets": 0,
+   "seconds_per_alarm": 474.5,
+   "causes": {},
+   "verdict": {
+    "PASS": 28,
+    "MASKED_PASS": 2
+   },
+   "hold_found_pose_error_at_least_5mm_or_2deg": {
+    "0.3": [
+     0.939130435,
+     0.896551724,
+     0.974137931,
+     108,
+     115
+    ],
+    "1": [
+     1.0,
+     1.0,
+     1.0,
+     116,
+     116
+    ],
+    "3": [
+     1.0,
+     1.0,
+     1.0,
+     116,
+     116
+    ]
+   },
+   "burst_found": {
+    "25": [
+     0.931034483,
+     0.827586207,
+     1.0,
+     27,
+     29
+    ],
+    "50": [
+     0.931034483,
+     0.827586207,
+     1.0,
+     27,
+     29
+    ],
+    "100": [
+     1.0,
+     1.0,
+     1.0,
+     29,
+     29
+    ]
+   },
+   "speed_flags": {
+    "flagged": 3,
+    "episodes": 2,
+    "low_motion": [
+     0.333333333,
+     0.0,
+     1.0,
+     1,
+     3
+    ],
+    "genuine_fast_steps": 14,
+    "genuine_fast_flagged": [
+     0.0,
+     0.0,
+     0.0,
+     0,
+     14
+    ]
+   },
+   "spikes_masked": [
+    2,
+    8
+   ],
+   "gripper_dead": []
+  }
+ },
+ "yam": {
+  "episodes": 20,
+  "arm_episodes": 40,
+  "clean_segments": 40,
+  "minutes": 19.6877778,
+  "original": {
+   "windows_kept": [
+    0.929336951,
+    0.895671117,
+    0.959501259,
+    54803,
+    58970
+   ],
+   "clean_segments_with_alarm": [
+    0.35,
+    0.225,
+    0.475,
+    14,
+    40
+   ],
+   "clean_segments_with_abort": [
+    0.35,
+    0.225,
+    0.475,
+    14,
+    40
+   ],
+   "onsets": 49,
+   "seconds_per_alarm": 24.107483,
+   "causes": {
+    "HOLD": 13,
+    "LIN+HOLD": 1
+   },
+   "verdict": {
+    "MASKED_PASS": 10,
+    "REVIEW_QUEUE": 6,
+    "PASS": 3,
+    "REJECT_RETRY": 1
+   },
+   "hold_found_pose_error_at_least_5mm_or_2deg": {
+    "0.3": [
+     0.80952381,
+     0.738562092,
+     0.877697842,
+     119,
+     147
+    ],
+    "1": [
+     1.0,
+     1.0,
+     1.0,
+     146,
+     146
+    ],
+    "3": [
+     1.0,
+     1.0,
+     1.0,
+     147,
+     147
+    ]
+   },
+   "burst_found": {
+    "25": [
+     0.975,
+     0.925,
+     1.0,
+     39,
+     40
+    ],
+    "50": [
+     0.975,
+     0.925,
+     1.0,
+     39,
+     40
+    ],
+    "100": [
+     0.975,
+     0.925,
+     1.0,
+     39,
+     40
+    ]
+   },
+   "speed_flags": {
+    "flagged": 11,
+    "episodes": 8,
+    "low_motion": [
+     0.181818182,
+     0.0,
+     0.5,
+     2,
+     11
+    ],
+    "genuine_fast_steps": 19,
+    "genuine_fast_flagged": [
+     0.105263158,
+     0.0,
+     0.230769231,
+     2,
+     19
+    ]
+   },
+   "spikes_masked": [
+    9,
+    11
+   ],
+   "gripper_dead": []
+  },
+  "revised": {
+   "windows_kept": [
+    0.99862642,
+    0.99686394,
+    0.999774035,
+    58889,
+    58970
+   ],
+   "clean_segments_with_alarm": [
+    0.025,
+    0.0,
+    0.075,
+    1,
+    40
+   ],
+   "clean_segments_with_abort": [
+    0.0,
+    0.0,
+    0.0,
+    0,
+    40
+   ],
+   "onsets": 1,
+   "seconds_per_alarm": 1181.26667,
+   "causes": {
+    "LIN": 1
+   },
+   "verdict": {
+    "PASS": 13,
+    "MASKED_PASS": 7
+   },
+   "hold_found_pose_error_at_least_5mm_or_2deg": {
+    "0.3": [
+     0.80952381,
+     0.738562092,
+     0.877697842,
+     119,
+     147
+    ],
+    "1": [
+     0.993150685,
+     0.978873239,
+     1.0,
+     145,
+     146
+    ],
+    "3": [
+     1.0,
+     1.0,
+     1.0,
+     147,
+     147
+    ]
+   },
+   "burst_found": {
+    "25": [
+     1.0,
+     1.0,
+     1.0,
+     40,
+     40
+    ],
+    "50": [
+     1.0,
+     1.0,
+     1.0,
+     40,
+     40
+    ],
+    "100": [
+     1.0,
+     1.0,
+     1.0,
+     40,
+     40
+    ]
+   },
+   "speed_flags": {
+    "flagged": 8,
+    "episodes": 7,
+    "low_motion": [
+     0.25,
+     0.0,
+     0.6,
+     2,
+     8
+    ],
+    "genuine_fast_steps": 19,
+    "genuine_fast_flagged": [
+     0.0526315789,
+     0.0,
+     0.115384615,
+     1,
+     19
+    ]
+   },
+   "spikes_masked": [
+    7,
+    11
+   ],
+   "gripper_dead": []
+  },
+  "swap": {
+   "natural": [],
+   "injected_found_all": [
+    1.0,
+    1.0,
+    1.0,
+    20,
+    20
+   ],
+   "injected_found_without_natural": [
+    1.0,
+    1.0,
+    1.0,
+    20,
+    20
+   ]
+  }
+ },
+ "stepped_readings": {
+  "aloha_coffee": {
+   "episodes": 4,
+   "moving_rows": 6902,
+   "repeated": 175,
+   "speed_flags": 0,
+   "low_motion": 0
+  },
+  "aloha_coffee_new": {
+   "episodes": 4,
+   "moving_rows": 9378,
+   "repeated": 232,
+   "speed_flags": 0,
+   "low_motion": 0
+  },
+  "aloha_fork_pick_up": {
+   "episodes": 4,
+   "moving_rows": 3413,
+   "repeated": 1469,
+   "speed_flags": 36,
+   "low_motion": 7
+  },
+  "aloha_tape": {
+   "episodes": 4,
+   "moving_rows": 4401,
+   "repeated": 95,
+   "speed_flags": 0,
+   "low_motion": 0
+  },
+  "aloha_thread_velcro": {
+   "episodes": 4,
+   "moving_rows": 4410,
+   "repeated": 96,
+   "speed_flags": 0,
+   "low_motion": 0
+  },
+  "droid": {
+   "episodes": 20,
+   "moving_rows": 5117,
+   "repeated": 0,
+   "speed_flags": 0,
+   "low_motion": 0
+  },
+  "yamuw": {
+   "episodes": 20,
+   "moving_rows": 49911,
+   "repeated": 94,
+   "speed_flags": 8,
+   "low_motion": 2
+  }
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "IPEC-COMMUNITY/FastUMI_100k_lerobot": {
+  "revision": "4cf7cca8fdc15d6f71ee0055553ce8a5e78aa9a0",
+  "modified": "2026-04-16",
+  "licence": null
+ },
+ "IPEC-COMMUNITY/austin_sailor_dataset_lerobot": {
+  "revision": "da8ad6a93d288df66d022387eeb13bc6e55d1d61",
+  "modified": "2025-03-07",
+  "licence": "apache-2.0"
+ },
+ "brandonyang/yam-ultrawide-teleop": {
+  "revision": "e0fae691e2eee74430dd463adf8e17180bc735e9",
+  "modified": "2026-08-06",
+  "licence": "apache-2.0"
+ },
+ "brandonyang/yam-vive-teleop": {
+  "revision": "38fc0d95b3ec77db266d095145cc130ae08689ea",
+  "modified": "2026-08-05",
+  "licence": "apache-2.0"
+ },
+ "cadene/droid_1.0.1": {
+  "revision": "56b622ac23335c2bb5909e1e3c72416033c65acf",
+  "modified": "2025-03-20",
+  "licence": "apache-2.0"
+ },
+ "lerobot/aloha_sim_insertion_human": {
+  "revision": "cc571a3c661df81b566dbfde3d5c1e85fcdf7884",
+  "modified": "2026-06-08",
+  "licence": "mit"
+ },
+ "lerobot/aloha_sim_transfer_cube_human": {
+  "revision": "6a43d500f101255823a9d2b9dc244eeb01a2cd31",
+  "modified": "2026-06-08",
+  "licence": "mit"
+ },
+ "lerobot/aloha_static_battery": {
+  "revision": "06dc3da83c4fd3d1889b00f1dfd3780da8421f64",
+  "modified": "2026-03-10",
+  "licence": "apache-2.0"
+ },
+ "lerobot/aloha_static_candy": {
+  "revision": "6728831ef9674b74f3ce20bf517890e9ee20b0d9",
+  "modified": "2025-09-27",
+  "licence": "mit"
+ },
+ "lerobot/aloha_static_coffee": {
+  "revision": "b144896feb1f37398a862927b22cd3abdf005a6b",
+  "modified": "2025-09-27",
+  "licence": "mit"
+ },
+ "lerobot/aloha_static_coffee_new": {
+  "revision": "a6e434c083dbd1e69e195c2f77ecd0a99948378b",
+  "modified": "2025-09-27",
+  "licence": "mit"
+ },
+ "lerobot/aloha_static_fork_pick_up": {
+  "revision": "6fa573d72f1a2d7c42fcbba4c9dd039b716c0161",
+  "modified": "2026-03-10",
+  "licence": "apache-2.0"
+ },
+ "lerobot/aloha_static_tape": {
+  "revision": "92955878beb0da15eee5d4d869841577f87e903e",
+  "modified": "2026-03-09",
+  "licence": "apache-2.0"
+ },
+ "lerobot/aloha_static_thread_velcro": {
+  "revision": "0c821c87334087dc8d385f55f236e9f9e5565ebf",
+  "modified": "2026-03-10",
+  "licence": "apache-2.0"
+ },
+ "lerobot/aloha_static_towel": {
+  "revision": "13ad96f5ed0e219e48c72471626a2e3d0eb5aeff",
+  "modified": "2025-12-12",
+  "licence": "apache-2.0"
+ }
+}

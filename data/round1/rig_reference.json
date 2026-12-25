@@ -1,0 +1,137 @@
+{
+ "aloha": {
+  "fps": 50.0,
+  "episodes": 10,
+  "flow_med": [
+   null,
+   null,
+   null
+  ],
+  "flow_steps": [
+   2,
+   0,
+   0
+  ],
+  "flow_mid_med": 3.3219032287597656,
+  "flow_mid_steps": 223,
+  "f_rest": 3.1865796923637366,
+  "div_flow": 3.1865796923637366,
+  "curv": 0.02,
+  "lag0": {
+   "arm1": 1.4138208444727256,
+   "arm2": -0.030032936934043665
+  }
+ },
+ "droid": {
+  "fps": 15.0,
+  "episodes": 10,
+  "flow_med": [
+   null,
+   null,
+   null
+  ],
+  "flow_steps": [
+   0,
+   0,
+   0
+  ],
+  "flow_mid_med": 11.111510276794434,
+  "flow_mid_steps": 43,
+  "f_rest": 4.691474628448486,
+  "div_flow": 4.691474628448486,
+  "curv": 0.02,
+  "lag0": {
+   "arm1": 0.1695875164936838
+  }
+ },
+ "fastumi_dual": {
+  "fps": 20.0,
+  "episodes": 10,
+  "flow_med": [
+   null,
+   null,
+   null
+  ],
+  "flow_steps": [
+   0,
+   0,
+   0
+  ],
+  "flow_mid_med": 3.9502344131469727,
+  "flow_mid_steps": 357,
+  "f_rest": 0.8409919083118437,
+  "div_flow": 0.8409919083118437,
+  "curv": 0.02,
+  "lag0": {
+   "arm1": 1.6864350390384875,
+   "arm2": 1.65807837763584
+  }
+ },
+ "fastumi_single": {
+  "fps": 20.0,
+  "episodes": 10,
+  "flow_med": [
+   null,
+   null,
+   null
+  ],
+  "flow_steps": [
+   0,
+   0,
+   0
+  ],
+  "flow_mid_med": 3.1652839183807373,
+  "flow_mid_steps": 278,
+  "f_rest": 0.9923444449901556,
+  "div_flow": 0.9923444449901556,
+  "curv": 0.02,
+  "lag0": {
+   "arm1": 1.5977413851669486
+  }
+ },
+ "sailor": {
+  "fps": 20.0,
+  "episodes": 10,
+  "flow_med": [
+   null,
+   null,
+   null
+  ],
+  "flow_steps": [
+   0,
+   0,
+   0
+  ],
+  "flow_mid_med": 9.202733421325684,
+  "flow_mid_steps": 0,
+  "f_rest": 11.189073181152335,
+  "div_flow": 11.189073181152335,
+  "curv": 0.02,
+  "lag0": {
+   "arm1": 0.5151223512792713
+  }
+ },
+ "yam": {
+  "fps": 30.0,
+  "episodes": 10,
+  "flow_med": [
+   null,
+   null,
+   null
+  ],
+  "flow_steps": [
+   0,
+   0,
+   0
+  ],
+  "flow_mid_med": 7.4181413650512695,
+  "flow_mid_steps": 169,
+  "f_rest": 0.9852473407983776,
+  "div_flow": 1.3423814056317016,
+  "curv": 0.02,
+  "lag0": {
+   "arm1": 0.07981771418811585,
+   "arm2": 0.15400709787811467
+  }
+ }
+}

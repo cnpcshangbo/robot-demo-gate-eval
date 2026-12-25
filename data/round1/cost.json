@@ -1,0 +1,53 @@
+{
+ "note": "Timed on one desktop CPU core (up to 12 episodes per rig) with the original implementation, while other jobs were running. Optical flow of the wrist cameras is the slow part.",
+ "rigs": {
+  "aloha": {
+   "cal_episodes": 10,
+   "cal_s": 6.595949914073572,
+   "episodes_timed": 12,
+   "frames_median": 500.0,
+   "gate_ms_per_frame": 0.5050274025073603,
+   "flow_ms_per_frame": 25.9380685932496
+  },
+  "droid": {
+   "cal_episodes": 10,
+   "cal_s": 0.28782740398310125,
+   "episodes_timed": 12,
+   "frames_median": 290.5,
+   "gate_ms_per_frame": 0.23603017219134054,
+   "flow_ms_per_frame": 13.07605284721388
+  },
+  "fastumi_dual": {
+   "cal_episodes": 10,
+   "cal_s": 0.24912590300664306,
+   "episodes_timed": 12,
+   "frames_median": 327.5,
+   "gate_ms_per_frame": 0.3721585083220551,
+   "flow_ms_per_frame": 29.387338877391066
+  },
+  "fastumi_single": {
+   "cal_episodes": 10,
+   "cal_s": 0.1606873399578035,
+   "episodes_timed": 12,
+   "frames_median": 261.0,
+   "gate_ms_per_frame": 0.22887112684760647,
+   "flow_ms_per_frame": 16.519192929808213
+  },
+  "sailor": {
+   "cal_episodes": 10,
+   "cal_s": 0.23681934492196888,
+   "episodes_timed": 12,
+   "frames_median": 620.5,
+   "gate_ms_per_frame": 0.10840748223314399,
+   "flow_ms_per_frame": 13.55522059405197
+  },
+  "yam": {
+   "cal_episodes": 10,
+   "cal_s": 0.4174075009068474,
+   "episodes_timed": 12,
+   "frames_median": 893.0,
+   "gate_ms_per_frame": 0.24834468727978143,
+   "flow_ms_per_frame": 25.29616352544058
+  }
+ }
+}

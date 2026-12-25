@@ -1,0 +1,9 @@
+# run_from_raw.sh and closedloop/prepare.py: scoring again from the public recordings. Also needs the ffmpeg command.
+-r requirements.txt
+huggingface_hub>=0.34
+pyarrow>=15
+mujoco>=3.1
+# closedloop/run_benchmark.py: training and evaluation, CUDA GPU with about 20 GB
+# lerobot==0.7.0
+# and, in the environment that SIM_PYTHON points to:
+# gym-aloha==0.1.1 mujoco==2.3.7

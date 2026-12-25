@@ -1,0 +1,6 @@
+encoder_quantized: true  # simulated joint encoders
+state: observation.state
+fk: {xml: trossen_vx300s/vx300s.xml, body: gripper_link, site: pinch, joints: [waist, shoulder, elbow, forearm_roll, wrist_angle, wrist_rotate]}
+arms:
+  arm1: {joints: [0, 1, 2, 3, 4, 5], grip: 6, own: w1, other: w2}
+  arm2: {joints: [7, 8, 9, 10, 11, 12], grip: 13, own: w2, other: w1}

@@ -1,0 +1,7 @@
+# reproduce_tables.py, run_all.sh and the tests (Python 3.10 or newer)
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+PyYAML>=6.0
+opencv-python-headless>=4.8
+pytest>=7

@@ -1,0 +1,6 @@
+group,events,clear_pose_fault,genuine_motion,unclear,not_judgeable
+"handheld, flagged by the gate",32,17,3,12,0
+"handheld, fast but not flagged",32,0,28,0,4
+"robot arms, flagged by the gate",3,0,0,3,0
+"robot arms, fast but not flagged",25,0,20,5,0
+"robot arms, hold alarms",16,0,16,0,0

@@ -1,0 +1,16 @@
+cohort,rig,session,episodes,with_fast,fast_steps,over3,frames
+A1,fastumi_dual,Add_Rice_to_Rice_Cooker,150,34,118,1,73666
+A1,fastumi_dual,Arrange_Toothbrush_and_Toothpaste,150,49,201,21,53664
+A1,fastumi_dual,Fold_the_Jeans,150,88,1011,10,53324
+A1,fastumi_dual,Open_Double_Door_Shoe_Cabinet,150,15,25,1,45445
+A1,fastumi_dual,Place_Pot_on_Induction_Cooktop,150,42,104,6,49258
+A1,fastumi_single,get_plate_and_spoon_from_dish_rack,150,8,12,0,42072
+A1,fastumi_single,heat_food_in_toaster_oven,150,18,40,0,48895
+A1,fastumi_single,iron_clothes,150,17,40,1,51662
+A1,fastumi_single,open_toilet_lid,150,30,59,1,40867
+A1,fastumi_single,pour_water_into_cup,150,2,5,0,54030
+A2,aloha,aloha_battery,38,0,0,0,22800
+A2,aloha,aloha_candy,39,0,0,0,27300
+A2,aloha,aloha_towel,38,12,28,0,19000
+A2,droid,droid,600,3,4,0,211559
+A2,yam,yam,50,5,12,0,47555
